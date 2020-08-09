@@ -3,6 +3,8 @@ These are Profiles I simply do not trust.
 * Click on the link to their FB Profile and decide for yourself.
 * If you agree they are spammers and scammers (like i think) - then block them!
 * When you block them - the ads they have will never show up for you!
+* The next names listed on this page - are not all the names or profiles I am tracking.
+* I am also tracking some on this PDF [Link](https://www.ztorres.net/docs/Zekes_Spammers_to_Block_Report_20200730.pdf) 
 
 Name/Alias | Type | Alleged Company | Answer User Questions | Reliable Identity | My Personal Opinion Why I Dont Trust
 -----------|----|----|----|----|----
