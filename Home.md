@@ -31,7 +31,7 @@ SAS Corp | Items where SAS Institute in Cary NC has for users and details on one
 User Groups | Items related to SAS User Group events, seminars or other 'group' related activity.
 Web Resources | Items like PDFs, media and other material that is: Free, open and requires minimal information to obtain.
 Books | Topics published via book medium or similar related publication standards. These may require purchase.
-Fraud Scam Spam | Items known to be of issues or concern.
+Fraud Scam Spam | Items known to be of issues or concern. My [Who To Block List](https://github.com/zeketorres/open-sas-learning-info/wiki/Who-To-Block-List)
 Beware Of | What to watch out for when searching for learning materials.
 Peer Training | People or companies I am aware of conducting training that appear to be "ok" or follow decent advertising standards.
  
@@ -94,7 +94,7 @@ Art Carpenter | Many books
 * Worse - they appear to require "someone" to share private contact information just so that potential consumer can get useful information and determine if they'd like to purchase or engage with this service.
 * Here is a link to Profiles I have my own opinion are suspect and recommend people block on FB.
 * Link (https://www.ztorres.net/docs/Zekes_Spammers_to_Block_Report_20200730.pdf)
-* WHO TO BLOCK PROFILES
+* WHO TO BLOCK PROFILES or [Who To Block List](https://github.com/zeketorres/open-sas-learning-info/wiki/Who-To-Block-List)
 
 
 # Beware Of Items and Facts
