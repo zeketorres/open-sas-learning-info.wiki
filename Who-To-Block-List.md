@@ -8,7 +8,7 @@ These are Profiles I simply do not trust.
 
 Name/Alias | Type | Alleged Company | Answer User Questions | Reliable Identity | My Personal Opinion Why I Dont Trust
 -----------|----|----|----|----|----
-Arati Jampha | [FB Link](https://www.facebook.com/igcp.clinical?sk=wall&fref=gs&dti=7189916198&hc_location=group_dialog) | IGCP Analytics | None/Seldom | Zero/Suspicious | I dont trust them. They spam lots of ads. Zero Help. Zero Identity.
+Arati Jampha | [FB Link](https://www.facebook.com/igcp.clinical?sk=wall&fref=gs&dti=7189916198&hc_location=group_dialog) | IGCP Analytics (aka: institute of good clinical practice) | None/Seldom | Zero/Suspicious | I dont trust them. They spam lots of ads. Zero Help. Zero Identity.
 Joshi Medicode | [FB Link](https://www.facebook.com/joshi.medicode?sk=wall&fref=gs&dti=7189916198&hc_location=group_dialog) | JoshiMedicode | None/Seldom | Zero/Suspicious | I dont trust them. They spam lots of ads. Zero Help. Zero Identity.
 Venkat Clinisoft | [FB Link](https://www.facebook.com/mahesh.ghtamaneni?sk=wall&fref=gs&dti=7189916198&hc_location=group_dialog) | Not sure  | None/Seldom | Zero/Suspicious | I dont trust them. They spam lots of ads. Zero Help. Zero Identity.
 Adem Adem |  [FB Link](https://www.facebook.com/profile.php?id=100023815038453&sk=wall&fref=gs&dti=7189916198&hc_location=group_dialog) | Not sure | None/Seldom | Zero/Suspicious | I dont trust them. They spam lots of ads. Zero Help. Zero Identity.
@@ -19,3 +19,5 @@ Clinigent Techsol | FB | Clinigent Techsol |  None/Seldom | Zero/Suspicious | I 
 Neeta Niwedi | FB | TechSoftSkillSource, Skillsource Techsoft |   None/Seldom | Zero/Suspicious | I dont trust them. They spam lots of ads. Zero Help. Zero Identity.
 Venkat Murugan | FB | Not Sure |   None/Seldom | Zero/Suspicious | I dont trust them. They spam lots of ads. Zero Help. Zero Identity. Always with whatsap and DM requests.  Not even sure if they are related to "Venkat Venkat" or "Venkat Clini"
 Gratisol Labs | FB | Flawed/Suspicious |    None/Seldom | Zero/Suspicious | I dont trust them. They spam lots of ads. Zero Help. Zero Identity. Always with whatsap and DM requests. 
+IQPro Analytics | FB | IQPRO |  None/Seldom | Zero/Suspicious | They spam lots and lots of ads. Zero Help. Zero Identity. 
+Sankhyana | FB | Sankhyana (with various names like that) |  None/Seldom | Zero/Suspicious | I dont trust them. They spam lots of ads. Zero Help. Zero Identity.
