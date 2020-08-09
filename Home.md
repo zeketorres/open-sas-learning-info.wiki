@@ -2,8 +2,11 @@
 Links and information gathered from other SAS Users for public and open learning of SAS Syntax
 
 # Publication Date and Limitations
-As of 2020/08/09 I am starting this page so i do need time to add links.
-I am using this page as a way to gather information and then quickly share the link with others.
+* As of 2020/08/09 I am starting this page so I do need time to add links.
+* I am using this page as a way to gather information and then quickly share the link with others.
+* The items I mention and share should be considered my personal opinion.
+* In all cases it should be standard that I am not affiliated or compensated by any site, person, entity etc mentioned.
+* In any circumstance where its relevant, I will stipulate how I am involved or affiliated with someone mentioned here.
 
 # Share the Link
 If you find this information useful feel free to share the link.
@@ -35,7 +38,7 @@ Peer Training | People or companies I am aware of conducting training that appea
  
 
 # Get Started 
-I really recommend you start your sas.com profile and indicate correctly your alert preference.
+I really recommend you start your [SAS.com](https://www.sas.com/en_us/home.html) profile and indicate correctly your alert preference.
 Due to CV19 - there are changes to how user groups meet.  This year SASGF 2020 had to switch to virtual.
 There is lots of content available now via that medium.
 
@@ -47,31 +50,30 @@ Due to CV19 - SAS Corporation in early March made lots of discounts available to
 I recommend you see if some of those discounts or "free" resources are still available.
 
 # SAS Corp
-Visit them via sas.com and open your own user profile.
-Once you do that you can use:  communities.sas.com and its a great place to search and also ask for help.
+Visit them via [SAS.com](https://www.sas.com/en_us/home.html) and open your own user profile.
+Once you do that you can use [Communities.SAS.com](https://communities.sas.com/) and its a great place to search and also ask for help.
 Its the SAS version of Stack Overflow.
 
 # User Groups
 SAS supports users. It has a multi decade legacy of that commitment.
-So there are groups world wide.
-Over the next few days I'll add Links to recognized SAS User Group Pages
+So there are groups world wide.  Link to "[Finding a SAS User Group](https://www.sas.com/en_us/connect/user-groups/find-a-group.html)"
 
 Group | Type | Description
 --------|-----|--------
-WCSUG | Local | Chicago Area SAS Users Group
-WUSS | Regional | Western Users of SAS Software
-MWSUG | Regional | Mid West SAS Users Group
-SESUG | Regional | South East SAS Users Group
-SCSUG | Regional | South Central SAS Users Group
-PharmaSUG | Special Interest | Pharma, Clinical SAS Users Group
-SASENSEI | Special Interest | Cyber group, game on learning SAS Syntax
+[WCSUG](https://www.wcsug.com/) | Local | Chicago Area SAS Users Group
+[WUSS](https://www.wuss.org/) | Regional | Western Users of SAS Software
+[MWSUG](https://www.mwsug.org/ ) | Regional | Mid West SAS Users Group
+[SESUG](https://www.sesug.org/ ) | Regional | South East SAS Users Group
+[SCSUG](https://www.scsug.org/ ) | Regional | South Central SAS Users Group
+[PharmaSUG](https://www.pharmasug.org/ ) | Special Interest | Pharma, Clinical SAS Users Group
+[SASENSEI](https://sasensei.com/leaderboard/global/month ) | Special Interest | Cyber group, game on learning SAS Syntax
 
 # Web Resources
 Here are lists of useful resources on the web.
 Name | Type | Description
 -----|------|---------
 Lexjansen.com | Web PDF Repository | Holds SAS User Papers from many many SAS User Group events.
-sasensei.com | SAS Syntax Game | Peer game that is for learning SAS. Some costs associated but minimal and fun. You can with correct answers go far with minimal funds.
+[SASENSEI](https://sasensei.com/leaderboard/global/month ) | SAS Syntax Game | Peer game that is for learning SAS. Some costs associated but minimal and fun. You can with correct answers go far with minimal funds.
 
 
 # Books
