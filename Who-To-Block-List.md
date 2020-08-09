@@ -18,3 +18,4 @@ Kumar Reddy | FB | RishiAppianTraining | None/Seldom | Zero/Suspicious | I dont 
 Clinigent Techsol | FB | Clinigent Techsol |  None/Seldom | Zero/Suspicious | I dont trust them. They spam lots of ads. Zero Help. Zero Identity. 
 Neeta Niwedi | FB | TechSoftSkillSource, Skillsource Techsoft |   None/Seldom | Zero/Suspicious | I dont trust them. They spam lots of ads. Zero Help. Zero Identity.
 Venkat Murugan | FB | Not Sure |   None/Seldom | Zero/Suspicious | I dont trust them. They spam lots of ads. Zero Help. Zero Identity. Always with whatsap and DM requests.  Not even sure if they are related to "Venkat Venkat" or "Venkat Clini"
+Gratisol Labs | FB | Flawed/Suspicious |    None/Seldom | Zero/Suspicious | I dont trust them. They spam lots of ads. Zero Help. Zero Identity. Always with whatsap and DM requests. 
