@@ -12,7 +12,7 @@ If you find this information useful feel free to share the link.
 If you think I need to add, modify, update something. Just let me know with a GIT change request/push/pull.
 Or find me on Linkedin, FB and send me an email.
 
-# purpose
+# Purpose
 
 I'm putting this together to help consolidate some useful links, urls and resources for learning.  If you have items to add, clone and make a request. Or send me an email.
 
@@ -37,7 +37,10 @@ Peer Training | People or companies I am aware of conducting training that appea
 # Get Started 
 I really recommend you start your sas.com profile and indicate correctly your alert preference.
 Due to CV19 - there are changes to how user groups meet.  This year SASGF 2020 had to switch to virtual.
-There is lots of content available now via that medium.  
+There is lots of content available now via that medium.
+
+* Here is a YouTube video I created a few months ago that describes some of this [Link](https://youtu.be/b94le4CzhoA)
+  
  
 # News and Alerts
 Due to CV19 - SAS Corporation in early March made lots of discounts available to users on books, training etc from their site.
