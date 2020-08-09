@@ -16,12 +16,11 @@ If you think I need to add, modify, update something. Just let me know with a GI
 Or find me on Linkedin, FB and send me an email.
 
 # Purpose
-
-I'm putting this together to help consolidate some useful links, urls and resources for learning.  If you have items to add, clone and make a request. Or send me an email.
+* I'm putting this together to help consolidate some useful links, urls and resources for learning.
+* Its also to help others using social media groups - what profiles I Trust or Distrust.
 
 
 # Table of Contents
-
 These are the sections and descriptions
 
 Topic | Description
@@ -47,7 +46,8 @@ There is lots of content available now via that medium.
  
 # News and Alerts
 Due to CV19 - SAS Corporation in early March made lots of discounts available to users on books, training etc from their site.
-I recommend you see if some of those discounts or "free" resources are still available.
+* I recommend you see if some of those discounts or "free" resources are still available.
+* SASGF 2021 is Going Virtual!
 
 # SAS Corp
 Visit them via [SAS.com](https://www.sas.com/en_us/home.html) and open your own user profile.
@@ -74,6 +74,7 @@ Name | Type | Description
 -----|------|---------
 Lexjansen.com | Web PDF Repository | Holds SAS User Papers from many many SAS User Group events.
 [SASENSEI](https://sasensei.com/leaderboard/global/month ) | SAS Syntax Game | Peer game that is for learning SAS. Some costs associated but minimal and fun. You can with correct answers go far with minimal funds.
+SAS-L | Email-ListServ | Hosted by University of Georgia. Its been around for decades. Still has users posting and discussing topics.
 
 
 # Books
@@ -93,6 +94,8 @@ Art Carpenter | Many books
 * Worse - they appear to require "someone" to share private contact information just so that potential consumer can get useful information and determine if they'd like to purchase or engage with this service.
 * Here is a link to Profiles I have my own opinion are suspect and recommend people block on FB.
 * Link (https://www.ztorres.net/docs/Zekes_Spammers_to_Block_Report_20200730.pdf)
+* WHO TO BLOCK PROFILES
+
 
 # Beware Of Items and Facts
 I want you to think of these things when you search for material to study, read, watch, learn about anything!
