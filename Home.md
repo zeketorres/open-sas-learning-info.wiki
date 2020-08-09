@@ -92,6 +92,7 @@ Art Carpenter | Many books
 # Beware Of Items and Facts
 I want you to think of these things when you search for material to study, read, watch, learn about anything!
 Item | Description | Concern
+-----|-----|-----
 No Identity | Zero Identity | The person who published an Ad you see - has a fake FB profile.  The website of company has Zero people who are real. The link to a "semi" trusted URL like linkedin isnt there - zero identity.  So who is this person?
 No Prices | Minimal Facts | They dont put prices - its a key way to get YOU to put yourself on the hook.  Caution!
 WhatsApp | Personal Info Fear | Here they want YOU/me to get useful information via sharing our private contact information.  This isnt cool.
@@ -99,10 +100,10 @@ Email Only | Personal Info Fear | Same as WhatsApp - apparently the only way to 
 
 I'll add more items here but think about it this way...
 
-If these people were legitimate trainers they would want to build a brand and reputation.
-They would also be recognized by some in our "peer" community.
-So have they authored SAS papers? Have the spoken at SAS User Conferences?
-These are not total requirements - but how do we (you) know who the trainers are?
+* If these people were legitimate trainers they would want to build a brand and reputation.
+* They would also be recognized by some in our "peer" community.
+* So have they authored SAS papers? Have the spoken at SAS User Conferences?
+* These are not total requirements - but how do we (you) know who the trainers are?
 ## What if the Trainer - just learned SAS two weeks ago? Would you pay for that?
 
 
