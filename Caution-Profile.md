@@ -32,6 +32,22 @@ Best
 
 Z
 
+***
+So what do i want?
+1. That ad's not be excessive - but at least related to 'sas' syntax.
+1. That an ad have some reasonable identification of the author.
+1. That the ad not rely on a user sharing private information like: Phone, Email, WhatsApp
+1. That ideally a trainer and author have some method of disclosing their qualifications or certifications to "us" the consumer.
+1. That the "name" of the company, entity you or i will pay - is also found reliably on LinkedIn
+1. That the trainer - author Identity is reliable so we know they have the skills to train and teach.
+
+I am not against "training".
+In fact if you follow some messages - I've volunteered to talk and learn about why this method of business is such.
+Since maybe I just dont understand a regional practice.
+However - this profile seems to love to hide behind 'other' profiles.
+
+Anyway - you decide!
+
 
 ***
 Who the profile is... Not sure - but they are not "sas" of Cary North Carolina.
@@ -40,4 +56,6 @@ Who the profile is... Not sure - but they are not "sas" of Cary North Carolina.
 
 ***
 
+Here is some messages they posted.  Note that all im asking is for some better advertising and more reliable identity information.
+![](https://www.ztorres.net/docs/spam_006_011_venkat.PNG)
 
