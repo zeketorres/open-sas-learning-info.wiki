@@ -39,7 +39,8 @@ Or find me on Linkedin, FB and send me an email.
 * Further they continually spam these ads. Cluttering the pages.
 * Worse - they never contribute to the newbie SAS users questions.
 * Worse - they appear to require "someone" to share private contact information just so that potential consumer can get useful information and determine if they'd like to purchase or engage with this service.
-## Here is a link to Profiles I have my own opinion are suspect and recommend people block on FB.
+## Here is a link to Profiles
+I have my own opinion and criteria for how these are suspect. So I am recommending people review for themselves and see if they would block those profiles on FB.  This would clean up their own FB group feeds.
 * Link (https://www.ztorres.net/docs/Zekes_Spammers_to_Block_Report_20200730.pdf)
 * WHO TO BLOCK PROFILES or [Who To Block List](https://github.com/zeketorres/open-sas-learning-info/wiki/Who-To-Block-List)
 
