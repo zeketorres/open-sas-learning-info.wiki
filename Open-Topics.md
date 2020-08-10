@@ -33,13 +33,13 @@ Or find me on Linkedin, FB and send me an email.
 * I'm putting this together to help consolidate some useful links, urls and resources for learning.
 * Its also to help others using social media groups - what profiles I Trust or Distrust.
 
-# Fraud Scam Spam
+# Fraud Scam Spam List
 * On FB social media there is a trend where some are posting training or alleged training.
 * However they do not disclose the basic identities of trainers or their qualifications.
 * Further they continually spam these ads. Cluttering the pages.
 * Worse - they never contribute to the newbie SAS users questions.
 * Worse - they appear to require "someone" to share private contact information just so that potential consumer can get useful information and determine if they'd like to purchase or engage with this service.
-* Here is a link to Profiles I have my own opinion are suspect and recommend people block on FB.
+## Here is a link to Profiles I have my own opinion are suspect and recommend people block on FB.
 * Link (https://www.ztorres.net/docs/Zekes_Spammers_to_Block_Report_20200730.pdf)
 * WHO TO BLOCK PROFILES or [Who To Block List](https://github.com/zeketorres/open-sas-learning-info/wiki/Who-To-Block-List)
 
