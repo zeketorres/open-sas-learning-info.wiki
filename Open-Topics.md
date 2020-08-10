@@ -1,40 +1,48 @@
-# Open SAS Learning Information
-Links and information gathered from other SAS Users for public and open learning of SAS Syntax
-
-# Publication Date and Limitations
-* As of 2020/08/09 I am starting this page so I do need time to add links.
-* I am using this page as a way to gather information and then quickly share the link with others.
-* The items I mention and share should be considered my personal opinion.
-* In all cases it should be standard that I am not affiliated or compensated by any site, person, entity etc mentioned.
-* In any circumstance where its relevant, I will stipulate how I am involved or affiliated with someone mentioned here.
-
-# Share the Link
-If you find this information useful feel free to share the link.
-
-# Help Update this information
-If you think I need to add, modify, update something. Just let me know with a GIT change request/push/pull.
-Or find me on Linkedin, FB and send me an email.
-
-# Purpose
-* I'm putting this together to help consolidate some useful links, urls and resources for learning.
-* Its also to help others using social media groups - what profiles I Trust or Distrust.
-
-
 # Table of Contents
 These are the sections and descriptions
 
 Topic | Description
 -----|----------------
+About | Quick FYI on Page
+Fraud Scam Spam List | Items known to be of issues or concern. My [Who To Block List](https://github.com/zeketorres/open-sas-learning-info/wiki/Who-To-Block-List)
 Get Started | Where and how to start
 News - Alerts | Items that might be temporary in nature. They might expire or have limitations.
 SAS Corp | Items where SAS Institute in Cary NC has for users and details on ones we/I am aware of.
 User Groups | Items related to SAS User Group events, seminars or other 'group' related activity.
 Web Resources | Items like PDFs, media and other material that is: Free, open and requires minimal information to obtain.
 Books | Topics published via book medium or similar related publication standards. These may require purchase.
-Fraud Scam Spam | Items known to be of issues or concern. My [Who To Block List](https://github.com/zeketorres/open-sas-learning-info/wiki/Who-To-Block-List)
 Beware Of | What to watch out for when searching for learning materials.
 Peer Training | People or companies I am aware of conducting training that appear to be "ok" or follow decent advertising standards.
- 
+
+
+# About: Publication Date and Limitations
+* As of 2020/08/09 I am starting this page so I do need time to add links.
+* I am using this page as a way to gather information and then quickly share the link with others.
+* The items I mention and share should be considered my personal opinion.
+* In all cases it should be standard that I am not affiliated or compensated by any site, person, entity etc mentioned.
+* In any circumstance where its relevant, I will stipulate how I am involved or affiliated with someone mentioned here.
+
+## Share the Link
+If you find this information useful feel free to share the link.
+
+## Help Update this information
+If you think I need to add, modify, update something. Just let me know with a GIT change request/push/pull.
+Or find me on Linkedin, FB and send me an email.
+
+## Purpose
+* I'm putting this together to help consolidate some useful links, urls and resources for learning.
+* Its also to help others using social media groups - what profiles I Trust or Distrust.
+
+# Fraud Scam Spam
+* On FB social media there is a trend where some are posting training or alleged training.
+* However they do not disclose the basic identities of trainers or their qualifications.
+* Further they continually spam these ads. Cluttering the pages.
+* Worse - they never contribute to the newbie SAS users questions.
+* Worse - they appear to require "someone" to share private contact information just so that potential consumer can get useful information and determine if they'd like to purchase or engage with this service.
+* Here is a link to Profiles I have my own opinion are suspect and recommend people block on FB.
+* Link (https://www.ztorres.net/docs/Zekes_Spammers_to_Block_Report_20200730.pdf)
+* WHO TO BLOCK PROFILES or [Who To Block List](https://github.com/zeketorres/open-sas-learning-info/wiki/Who-To-Block-List)
+
 
 # Get Started 
 I really recommend you start your [SAS.com](https://www.sas.com/en_us/home.html) profile and indicate correctly your alert preference.
@@ -84,17 +92,6 @@ Author | Book Name / Description
 Rick Aster | SAS Programming Secrets
 Ron Cody | Many books
 Art Carpenter | Many books
-
-
-# Fraud Scam Spam
-* On FB social media there is a trend where some are posting training or alleged training.
-* However they do not disclose the basic identities of trainers or their qualifications.
-* Further they continually spam these ads. Cluttering the pages.
-* Worse - they never contribute to the newbie SAS users questions.
-* Worse - they appear to require "someone" to share private contact information just so that potential consumer can get useful information and determine if they'd like to purchase or engage with this service.
-* Here is a link to Profiles I have my own opinion are suspect and recommend people block on FB.
-* Link (https://www.ztorres.net/docs/Zekes_Spammers_to_Block_Report_20200730.pdf)
-* WHO TO BLOCK PROFILES or [Who To Block List](https://github.com/zeketorres/open-sas-learning-info/wiki/Who-To-Block-List)
 
 
 # Beware Of Items and Facts
