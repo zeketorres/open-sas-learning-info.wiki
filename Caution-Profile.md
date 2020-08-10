@@ -78,3 +78,9 @@ Who the profile is... Not sure - but they are not "sas" of Cary North Carolina.
 Here is some messages they posted.  Note that all im asking is for some better advertising and more reliable identity information.
 ![](https://www.ztorres.net/docs/spam_006_011_venkat.PNG)
 
+***
+Some parts of conversation where this "onlinesas" profile and I seemed to be having a constructive conversation.
+
+![Example](https://www.ztorres.net/docs/spam_444_012_onlinesas.PNG)
+
+
