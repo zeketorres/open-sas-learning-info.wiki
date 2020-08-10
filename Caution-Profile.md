@@ -17,6 +17,8 @@ Well here lets simplify - YOU be the judge.
 * Anything that resembles "training" is done for my own sourced corporate clients or one to one collauges.
 * Anything that resembles "training" - tell you what - if i do it for the "public" (YOU) - i'll give it to you for free.
 
+* They seem to have lots of "related profiles" but which is it? See more below!
+
 Give me a few minutes and I'll post some images of the kind of questionable material and concerning statements these profiles are making.
 
 But All I'd like for you to do as you judge - is be informed.
@@ -32,6 +34,10 @@ Z
 
 
 ***
+Who the profile is... Not sure - but they are not "sas" of Cary North Carolina.
 
+![Not sas of Cary NC](https://www.ztorres.net/docs/Fake_saslearning_profile_001.PNG)
 
 ***
+
+
