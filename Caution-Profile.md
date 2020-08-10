@@ -11,6 +11,20 @@ Further - IF you did get a certificate from them - and someone who is hiring you
 Think about it - you could be in some tough situation that appears you either got fooled by this trainer or - that you are trying to pass fake credentials.
 
 Anyway - this profile ("sas learner") is today (8/10/2020) posting that I am questionable.
+As of this message - there appears to be a relationship between these profiles:
+
+* Shiv Gaur - Not exactly real name - I found some questionable or varying info.
+* SASLearner - Not related to the real company.
+* Grow - some other training company
+* Onlinesasinstitute - Shiv Gaur seems to be leading this profile too.
+
+***
+Last week Shiv or someone from one of those profiles seemed to be friendly and we seemed to end off on a better footing.
+Now - not so much.
+Anyway - to me - I'll keep publishing my opinion and open facts - YOU decide for yourself.
+
+***
+
 Well here lets simplify - YOU be the judge.
 * I am not a trainer today nor do I see that being any revenue generating thing for my career.  Certainly not from public students sourced on social media.
 * I have no desire to engage in training to public etc. 
@@ -47,6 +61,11 @@ Since maybe I just dont understand a regional practice.
 However - this profile seems to love to hide behind 'other' profiles.
 
 Anyway - you decide!
+
+*** 
+Visit my "Who To Block List" [Link](https://github.com/zeketorres/open-sas-learning-info/wiki/Who-To-Block-List)
+You can then view the profiles for yourself and decide.
+Thx!
 
 
 ***
