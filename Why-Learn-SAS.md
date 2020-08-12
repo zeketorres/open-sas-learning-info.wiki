@@ -63,7 +63,7 @@ well again - only if you really dont hate sas - go to the page i mentioned befor
 *If you wish to improve all our experience in those groups - take a look for yourself on this wiki to see who you would like to block!
 * Link to the [Who To Block List](https://github.com/zeketorres/open-sas-learning-info/wiki/Who-To-Block-List).
 
-****
+***
 # Disclaimer
 * In case someone missed my theme - I am not a hater of SAS.
 * I do not believe the sas syntax is in any serious decline.
@@ -71,3 +71,6 @@ well again - only if you really dont hate sas - go to the page i mentioned befor
 * I am an advocate of "Syntax Diversity". I myself appreciate Python and work to learn more and more of it.
 * I think the true skill to master is GIT and version control for Syntax Diversity in projects.
 * In follow up pages here later i'll write up some topics that explain what I think Data Analysis is becoming with the advent of team skill diversity.
+
+***
+* My page for "I-Dont-Hate-SAS" - is as of 2020/08/11 - at 850pm cst - im drafting it so be alert and aware for when i publish it here tonight.
