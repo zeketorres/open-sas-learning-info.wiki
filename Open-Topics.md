@@ -41,7 +41,7 @@ Or find me on Linkedin, FB and send me an email.
 * Worse - they appear to require "someone" to share private contact information just so that potential consumer can get useful information and determine if they'd like to purchase or engage with this service.
 ## Here is a link to Profiles
 I have my own opinion and criteria for how these are suspect. So I am recommending people review for themselves and see if they would block those profiles on FB.  This would clean up their own FB group feeds.
-* Link (https://www.ztorres.net/docs/Zekes_Spammers_to_Block_Report_20200730.pdf)
+
 * WHO TO BLOCK PROFILES or [Who To Block List](https://github.com/zeketorres/open-sas-learning-info/wiki/Who-To-Block-List)
 
 
@@ -57,6 +57,8 @@ There is lots of content available now via that medium.
 Due to CV19 - SAS Corporation in early March made lots of discounts available to users on books, training etc from their site.
 * I recommend you see if some of those discounts or "free" resources are still available.
 * SASGF 2021 is Going Virtual!
+* SAS Announced "SAS Programmer Week"! Free - Look! [Link](https://lnkd.in/eryD64e)
+
 
 # SAS Corp
 Visit them via [SAS.com](https://www.sas.com/en_us/home.html) and open your own user profile.
