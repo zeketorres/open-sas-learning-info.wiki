@@ -4,7 +4,8 @@
 *  When you block them - the ads they have will never show up for you!
 *  The next names listed on this page - are not all the names or profiles I am tracking.
 
-# I am also tracking some on these PDFs Here are links to PDFS of my latest reports
+# I am tracking the links via PDFs
+These are the links to those PDF's for you to review and make up your own mind
 * Report On Who To Block (MANY Profiles)- 2020/08/30 [Link](https://www.ztorres.net/docs/Spammers_scammers_Zeke_20200830_Block.pdf)
 * Report On Who To Block (OLS Profile) - 2020/08/30 [Link](https://www.ztorres.net/docs/Spammers_scammers_Zeke_20200830_Block_OLS_SG.pdf)
 * Report On Who Turned Out Ok! - 2020/08/30 [Link](https://www.ztorres.net/docs/Spammers_scammers_Zeke_20200815_KEEP.pdf)
