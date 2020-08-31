@@ -1,10 +1,19 @@
-These are Profiles I simply do not trust.
+# These are Profiles I simply do not trust.
+*  Click on the link to their FB Profile and decide for yourself.
+*  If you agree they are spammers and scammers (like i think) - then block them!
+*  When you block them - the ads they have will never show up for you!
+*  The next names listed on this page - are not all the names or profiles I am tracking.
 
-* Click on the link to their FB Profile and decide for yourself.
-* If you agree they are spammers and scammers (like i think) - then block them!
-* When you block them - the ads they have will never show up for you!
-* The next names listed on this page - are not all the names or profiles I am tracking.
-* I am also tracking some on this PDF [Link](https://www.ztorres.net/docs/Zekes_Spammers_to_Block_Report_20200730.pdf) 
+# I am also tracking some on these PDFs Here are links to PDFS of my latest reports
+* Report On Who To Block (MANY Profiles)- 2020/08/30 [Link](https://www.ztorres.net/docs/Spammers_scammers_Zeke_20200830_Block.pdf)
+* Report On Who To Block (OLS Profile) - 2020/08/30 [Link](https://www.ztorres.net/docs/Spammers_scammers_Zeke_20200830_Block_OLS_SG.pdf)
+* Report On Who Turned Out Ok! - 2020/08/30 [Link](https://www.ztorres.net/docs/Spammers_scammers_Zeke_20200815_KEEP.pdf)
+* Report On Who To be Cautious of - 2020/08/30 [Link](https://www.ztorres.net/docs/Spammers_scammers_Zeke_20200830_Warning.pdf)
+
+# Older Reports
+*  Report from 2020-07-30 [Link](https://www.ztorres.net/docs/Zekes_Spammers_to_Block_Report_20200730.pdf) 
+
+# Here is a table with a summary of some of the profiles from my PDFS above.
 
 Name/Alias | Type | Alleged Company | Answer User Questions | Reliable Identity | My Personal Opinion Why I Dont Trust
 -----------|----|----|----|----|----
