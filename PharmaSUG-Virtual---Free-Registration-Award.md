@@ -1,0 +1,35 @@
+# Giving Back - Helping Out
+So I'd like to do something to help out and give back.
+
+# Free Registration to PharmaSug Virtual!
+Yes - I'm going to pay for one registration.
+
+# How to qualify
+* Send me an email with:
+> 1. Your resume.
+> 2. A short message describing "WHY" I should pick you.
+> 3. What do you like, think of SAS and what are you doing with your career or would like to do is useful to have in the message.
+> 4. If you already subscribe to SASENSEI - you'll be more likely to win over others. Send your SASENSEI Profile Link.
+* You must include a LinkedIn URL or Link - NOT just a FB link.
+* Your FB and social media must be reasonably identifiable to a legit person... not "Tech Page-R-Us".
+* The email to send to is:  info@ztorres.net
+
+# Disclosure
+For this scholarship drive - I'd like to disclose I have no business or financial association with the User Group(s).
+I am simply doing what I can to increase awareness to the event and help someone.
+
+# Privacy
+For the sake of transparency and openness... I am requiring that if you wish to be considered for this scholarship - if you are selected and awarded - yes your allowing your name to be disclosed to the general public.  AKA - yes i'll announce who the winners are on FB etc.
+
+# Scholarship Basics
+* So I will fund, pay for this registration.
+* My own funds so my own rules and criteria.
+* I decide what is fair and while I dont expect to change the rules or criteria without just reasons - i reserve the right to if i deem appropriate for any suspicions of any sort.
+
+# Duration and Basics
+* This is a short campaign or drive starting tonight 10/06/2020 at 10:17pm cst Chicago. Heck I just thought of it.
+* This expires or wraps up for submitting your name and information by - 10/10/2020 8:00am cst Chicago.
+* Winners will be notified by 10/11/2020 or sooner.
+* Just because your submitted - does not mean you will get picked.
+* Your information will not be shared with anyone - period. Not even the user group. 
+* I will pick from those who entered and work out with the user group, winner etc the necessary details to let them obtain their registration.
