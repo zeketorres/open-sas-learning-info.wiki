@@ -2,7 +2,9 @@
 So I'd like to do something to help out and give back.
 
 # Free Registration to PharmaSug Virtual!
-Yes - I'm going to pay for one registration.
+* Yes - I'm going to pay for one registration.
+* Link to PharmaSUG Event.. [One Day Virtual Event](https://www.pharmasug.org/sde/rtp2020.html)
+* **** Follow instructions for my scholarship.  
 
 # How to qualify
 * Send me an email with:
@@ -15,14 +17,15 @@ Yes - I'm going to pay for one registration.
 * The email to send to is:  info@ztorres.net
 
 # Disclosure
-For this scholarship drive - I'd like to disclose I have no business or financial association with the User Group(s).
-I am simply doing what I can to increase awareness to the event and help someone.
+* For this scholarship drive - I'd like to disclose I have no business or financial association with the User Group(s).
+* I am simply doing what I can to increase awareness to the event and help someone.
+* **** ITS very important you understand I have nothing to do with PharmaSUG.  So I do suggest and encourage you to learn about the event and if you have the funds yourself - sure - enroll and register. However - if you seek financial assistance with my scholarship - its separate from the registration process.  Submitting your entry to me - does NOT assure you will get funds from me unless you are selected by me as a winner.
 
 # Privacy
 For the sake of transparency and openness... I am requiring that if you wish to be considered for this scholarship - if you are selected and awarded - yes your allowing your name to be disclosed to the general public.  AKA - yes i'll announce who the winners are on FB etc.
 
 # Scholarship Basics
-* So I will fund, pay for this registration.
+* So I will fund, pay for this one registration.
 * My own funds so my own rules and criteria.
 * I decide what is fair and while I dont expect to change the rules or criteria without just reasons - i reserve the right to if i deem appropriate for any suspicions of any sort.
 
