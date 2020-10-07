@@ -16,7 +16,7 @@ Peer Training | People or companies I am aware of conducting training that appea
 
 
 # About: Publication Date and Limitations
-* As of 2020/08/09 I am starting this page so I do need time to add links.
+* Updated 2020/10/07
 * I am using this page as a way to gather information and then quickly share the link with others.
 * The items I mention and share should be considered my personal opinion.
 * In all cases it should be standard that I am not affiliated or compensated by any site, person, entity etc mentioned.
@@ -50,15 +50,14 @@ I really recommend you start your [SAS.com](https://www.sas.com/en_us/home.html)
 Due to CV19 - there are changes to how user groups meet.  This year SASGF 2020 had to switch to virtual.
 There is lots of content available now via that medium.
 
+# SAS - Where to Get Started 
 * Here is a YouTube video I created a few months ago that describes some of this [Link](https://youtu.be/b94le4CzhoA)
   
  
 # News and Alerts
 Due to CV19 - SAS Corporation in early March made lots of discounts available to users on books, training etc from their site.
 * I recommend you see if some of those discounts or "free" resources are still available.
-* SASGF 2021 is Going Virtual!
-* SAS Announced "SAS Programmer Week"! Free - Look! [Link](https://lnkd.in/eryD64e)
-
+* SASGF 2021 is Going Virtual! As of today 2020/10/07 - the SASGF 21 Call for Papers is likely coming soon!
 
 # SAS Corp
 Visit them via [SAS.com](https://www.sas.com/en_us/home.html) and open your own user profile.
@@ -83,7 +82,7 @@ Group | Type | Description
 Here are lists of useful resources on the web.
 Name | Type | Description
 -----|------|---------
-Lexjansen.com | Web PDF Repository | Holds SAS User Papers from many many SAS User Group events.
+[LexJansen](https://Lexjansen.com) | Web PDF Repository | Holds SAS User Papers from many many SAS User Group events.
 [SASENSEI](https://sasensei.com/leaderboard/global/month ) | SAS Syntax Game | Peer game that is for learning SAS. Some costs associated but minimal and fun. You can with correct answers go far with minimal funds.
 SAS-L | Email-ListServ | Hosted by University of Georgia. Its been around for decades. Still has users posting and discussing topics.
 
