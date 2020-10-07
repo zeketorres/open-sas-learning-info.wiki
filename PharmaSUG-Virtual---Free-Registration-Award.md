@@ -20,14 +20,18 @@ So I'd like to do something to help out and give back.
 * For this scholarship drive - I'd like to disclose I have no business or financial association with the User Group(s).
 * I am simply doing what I can to increase awareness to the event and help someone.
 * **** ITS very important you understand I have nothing to do with PharmaSUG.  So I do suggest and encourage you to learn about the event and if you have the funds yourself - sure - enroll and register. However - if you seek financial assistance with my scholarship - its separate from the registration process.  Submitting your entry to me - does NOT assure you will get funds from me unless you are selected by me as a winner.
+* Maximum Value of Award is - $35.00 USD. The published price for a single online registration for this event via Pharmasug.
 
 # Privacy
 For the sake of transparency and openness... I am requiring that if you wish to be considered for this scholarship - if you are selected and awarded - yes your allowing your name to be disclosed to the general public.  AKA - yes i'll announce who the winners are on FB etc.
 
 # Scholarship Basics
-* So I will fund, pay for this one registration.
+* So I will fund, pay for this one registration. Maximum value of $35.00 USD.
 * My own funds so my own rules and criteria.
 * I decide what is fair and while I dont expect to change the rules or criteria without just reasons - i reserve the right to if i deem appropriate for any suspicions of any sort.
+
+# What if...
+* If the winner I select has already paid for the registration of Pharmasug - I will work it out with them and make sure they are compensated the 'award amount'.
 
 # Duration and Basics
 * This is a short campaign or drive starting tonight 10/06/2020 at 10:17pm cst Chicago. Heck I just thought of it.
