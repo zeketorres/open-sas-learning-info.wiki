@@ -1,86 +1,36 @@
-So this is a profile that is really of concern.
-In My Opinion - They are NOT related to the SAS Corporation in Cary North Carolina.
+# Updates! As of 2020/10
+So there is an update and some developments.
 
-Yet they have a few social media profiles that seem related or inter related.
-They choose to use this "sas" naming convention.
-* Zero Linkedin Identity
-* Zero Help to User Questions on FB social media groups
+# History and Context
+So back in about May, June of 2020 - I'd started a campaign mostly on FB SAS User Groups that focused on Spam and Scam "trainers" that post numerous ads but zero identity.  Needless to say - many didnt like that.  Its still an on going push or drive on my part.  I've got NOTHING against trainers or learning services - Its about "How" they advertise and force interested potential customers into disclosing personal information just to get facts needed to decide if they want to become 'customers'. Anyway - One 'trainer' in particular - really had some questionable practices.  This resulted in some really interesting FB messages and posts.  And frankly I had no idea where this was going to go. But.
 
-Further - IF you did get a certificate from them - and someone who is hiring you asked you: "is this SAS from Cary NC?"
-* What is your answer?  
-Think about it - you could be in some tough situation that appears you either got fooled by this trainer or - that you are trying to pass fake credentials.
+# Good News
+I think this person got the message. And he and his team seem to have literally shifted how they advertise in many ways.  If I were to 'see' them with fresh eyes today - i'd never know they had the issues I'd spotted and called them out on back in the early part of the summer.  So he and I even exchanged some additional FB messages and i advised him of the following...
 
-Anyway - this profile ("sas learner") is today (8/10/2020) posting that I am questionable.
-As of this message - there appears to be a relationship between these profiles:
+# Wait and See
+Given his distinct effort to improve his advertising, web site, identity disclosures and other items - sure - I really have no reason to ramp up my criticism of his team or business in such a harsh way.  However - I reserve the right to simply - reduce that criticism and maybe observe and watch etc. 
 
-* Shiv Gaur - Not exactly real name - I found some questionable or varying info.
-* SASLearner - Not related to the real company.
-* Grow - some other training company
-* Onlinesasinstitute - Shiv Gaur seems to be leading this profile too.
+# So What Does this Mean?
+Look - Its not exactly "let bygones be bygones". So I know who he is, facts, details etc from the information I gathered. But I do think he is really progressive in his thinking and its impressed me how much effort he has put to clean all this up.  I do not think its fair to be critical at this stage. I also dont think it serves a purpose to "point" harshly - at past practices when this dude is trying to run a business and clearly - committed to stepping up his work, efforts etc. 
 
-***
-Last week Shiv or someone from one of those profiles seemed to be friendly and we seemed to end off on a better footing.
-Now - not so much.
-Anyway - to me - I'll keep publishing my opinion and open facts - YOU decide for yourself.
+# So Is this an Endorsement?
+I dont think so. I'm not there yet.  My idea of an endorsement isnt for sale or purchase.  I also am not swayed so easily to forget how we got here - not just with him but with many scam and spam trainers still out there.  However - I must say - yeah this dude saw the challenge - and stepped up. Thats impressive. I can fully respect he was upset (as other scam spam trainers) at HOW I started calling everyone out - but this dude - came thru. Thats pretty cool.
 
-***
+# Are we buddies?
+Nah - im not sure that he is going to send me a birthday present or buy me a drink meant for me to drink and not get thrown in my face.  However - I do think that there is a mutual respect of sorts.  And nothing is impossible.  I really do look forward to see more content and success from this person - but not just for him - but what he contributes to the SAS Community. However - that is my opinion and I cant oblige anyone on that. Nor would I criticize someone who is busy with a business and doesnt have time to contribute to the software community the way they'd like - cause thats "me" too.
 
-Well here lets simplify - YOU be the judge.
-* I am not a trainer today nor do I see that being any revenue generating thing for my career.  Certainly not from public students sourced on social media.
-* I have no desire to engage in training to public etc. 
-* Anything that resembles "training" is done for my own sourced corporate clients or one to one collauges.
-* Anything that resembles "training" - tell you what - if i do it for the "public" (YOU) - i'll give it to you for free.
+# Are we "enemies"?
+I dont think so - maybe peers who had a disagreement on "how to advertise".  Where my idea was to focus on customer safety and awareness - period.  His to me as I look back was a matter of "I'm going to do what I can to help get business and sales - i do care about my customers - but they arent picky on details - why are you picking on me for that?".  I think he saw that I was NOT picking on ONE single trainer - but the methods of "many" trainers.
 
-* They seem to have lots of "related profiles" but which is it? See more below!
+# My Opinion Shouldnt Matter
+Look this is all my own opinion. Im simply asking that the person(s) who seek training and learning - consider asking the questions I'm recommending they ask before they get locked into a class or trainer that wont give them a value for their money.
 
-Give me a few minutes and I'll post some images of the kind of questionable material and concerning statements these profiles are making.
+# Who is this guy or dude?
+I'm not sure that matters now - seriously.  I'm going to share this page with him and see if he wants me to mention who he is here in the closing paragraph.  But frankly - if you read this and appreciate the situation - you'll understand the important thing is YOU - the reader - being ready to ASK ANY TRAINER - REAL QUESTIONS before you BUY - SHOP - SPEND - SHARE YOUR PERSONAL INFORMATION!
 
-But All I'd like for you to do as you judge - is be informed.
-To also - Question - not just me - but question everyone who seeks to get your: Email, Phone, Whatsapp, time, money.
+# To all
+* Stay Safe, Healthy - Strong!
+* Be on the look out for SAS Global Forum 2021 Call for Papers!
 
-I really don't mind if you block me or not.
-
-Have a safe and strong week!
-
-Best
-
-Z
-
-***
-So what do i want?
-1. That ad's not be excessive - but at least related to 'sas' syntax.
-1. That an ad have some reasonable identification of the author.
-1. That the ad not rely on a user sharing private information like: Phone, Email, WhatsApp
-1. That ideally a trainer and author have some method of disclosing their qualifications or certifications to "us" the consumer.
-1. That the "name" of the company, entity you or i will pay - is also found reliably on LinkedIn
-1. That the trainer - author Identity is reliable so we know they have the skills to train and teach.
-
-I am not against "training".
-In fact if you follow some messages - I've volunteered to talk and learn about why this method of business is such.
-Since maybe I just dont understand a regional practice.
-However - this profile seems to love to hide behind 'other' profiles.
-
-Anyway - you decide!
-
-*** 
-Visit my "Who To Block List" [Link](https://github.com/zeketorres/open-sas-learning-info/wiki/Who-To-Block-List)
-You can then view the profiles for yourself and decide.
-Thx!
-
-
-***
-Who the profile is... Not sure - but they are not "sas" of Cary North Carolina.
-
-![Not sas of Cary NC](https://www.ztorres.net/docs/Fake_saslearning_profile_001.PNG)
-
-***
-
-Here is some messages they posted.  Note that all im asking is for some better advertising and more reliable identity information.
-![](https://www.ztorres.net/docs/spam_006_011_venkat.PNG)
-
-***
-Some parts of conversation where this "onlinesas" profile and I seemed to be having a constructive conversation.
-
-![Example](https://www.ztorres.net/docs/spam_444_012_onlinesas.PNG)
 
 
