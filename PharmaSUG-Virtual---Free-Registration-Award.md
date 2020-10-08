@@ -3,6 +3,7 @@ So I'd like to do something to help out and give back.
 
 # Free Registration to PharmaSug Virtual!
 * Yes - I'm going to pay for one registration.
+* One Registration is defined as: $35.00 Virtual Conference Registration AND $100.00 CDISC R. Watson Class
 * Link to PharmaSUG Event.. [One Day Virtual Event](https://www.pharmasug.org/sde/rtp2020.html)
 * **** Follow instructions for my scholarship.  
 
@@ -26,12 +27,17 @@ So I'd like to do something to help out and give back.
 For the sake of transparency and openness... I am requiring that if you wish to be considered for this scholarship - if you are selected and awarded - yes your allowing your name to be disclosed to the general public.  AKA - yes i'll announce who the winners are on FB etc.
 
 # Scholarship Basics
-* So I will fund, pay for this one registration. Maximum value of $35.00 USD.
+* So I will fund, pay for this one registration.
+* One Registration is defined as having a USD Value
+* Total maximum "value" will not exceed $135.00 USD
+* The funds or award are not sent to the 'winner' of scholarship. These funds have been PRE-paid to the conference, trainer
+* There is NO (zero) cash award to the winner of this scholarship. 
+* The Awarded Registration includes: $35.00 Virtual Conference Registration AND $100.00 CDISC R. Watson Class
 * My own funds so my own rules and criteria.
-* I decide what is fair and while I dont expect to change the rules or criteria without just reasons - i reserve the right to if i deem appropriate for any suspicions of any sort.
+* I decide what is fair and while I dont expect to change the rules or criteria without just reasons - I reserve the right to if I deem appropriate for any suspicions of any sort.
 
 # What if...
-* If the winner I select has already paid for the registration of Pharmasug - I will work it out with them and make sure they are compensated the 'award amount'.
+* If the winner I select has already paid for the registration of Pharmasug - I will work it out with them and make sure they are compensated the 'award amount' - if this is possible. If this effort to resolve this issue becomes to complicated for me, the winner, the conference - i will revoke the prize from that person for clear failure to comprehend a simple process and taking up peoples time on what should be a fun, simple prize.
 
 # Duration and Basics
 * This is a short campaign or drive starting tonight 10/06/2020 at 10:17pm cst Chicago. Heck I just thought of it.
