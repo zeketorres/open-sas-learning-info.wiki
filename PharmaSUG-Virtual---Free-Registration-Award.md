@@ -7,6 +7,10 @@ So I'd like to do something to help out and give back.
 * Link to PharmaSUG Event.. [One Day Virtual Event](https://www.pharmasug.org/sde/rtp2020.html)
 * **** Follow instructions for my scholarship.  
 
+# Key Dates to be aware of
+* Pharmasug Early Pricing expires SOON!
+* This Scholarship contest is also time sensitive!
+
 # How to qualify
 * Send me an email with:
 > 1. Your resume.
