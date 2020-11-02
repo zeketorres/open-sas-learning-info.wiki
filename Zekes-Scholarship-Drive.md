@@ -4,6 +4,11 @@ So I'd like to do something to help out and give back.
 # Free Class!
 Yes - I'm going to pay for two students to take a class.
 
+# Status as of 11/02/2020
+* Yes these students were selected and are either in training or done with training!
+* I'll start a new scholarship drive soon!
+
+
 # How to qualify
 * Send me an email with:
 > 1. Your resume.
