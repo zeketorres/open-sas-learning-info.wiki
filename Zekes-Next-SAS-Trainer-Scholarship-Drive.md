@@ -65,6 +65,8 @@ Email: info@ztorres.net
 * Disclosure of "scholarship" - at some point i will make public - the first name or first initial, last name or last initial of some way to demonstrate to everyone this was awarded.  But personal contact information will not be shared. 
 * If you enter by sending me an email - its because you understand all these rules and all these ideas.
 
-
-
+# Even Trainers from WHO TO BLOCK... Can apply!
+* I will even allow applications from these trainers to see if we can get them to improve!
+* [List of Flawed Trainers](https://github.com/zeketorres/open-sas-learning-info/wiki/Who-To-Block-List) 
+ 
 
