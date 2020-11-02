@@ -1,6 +1,11 @@
 # Giving Back - Helping Out
 So I'd like to do something to help out and give back.
 
+# Status as of 11/02/2020
+* Yes these scholarship(s) were awarded
+* PharmaSUG was really cool and helpful too!
+* Student(s) participated!
+
 # Free Registration to PharmaSug Virtual!
 * Yes - I'm going to pay for one registration.
 * One Registration is defined as: $35.00 Virtual Conference Registration AND $100.00 CDISC R. Watson Class
